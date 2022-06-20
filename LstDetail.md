@@ -1,0 +1,20 @@
+* entire place/private room
+bedrooms
+beds + size (twin, full, queen, king)
+bathrooms
+property type (house, apartment, guesthouse)
+wifi
+washer/dryer
+kitchen
+air conidtioning
+tv
+iron
+hair dryer
+pool
+hot tub
+free parking
+smoking allowed/nonsmoking
+waterfront
+beachfront
+self check-in
+
