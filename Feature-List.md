@@ -8,17 +8,29 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Properties (Notebooks)
-* Logged in users can POST properties.
-* Logged in users can EDIT and DELETE properties.
-* Logged in users can GET all their properties.
+## 3. Spots (Properties)
+* Logged in users can search (GET) all spots.
+* Logged in hosts can create (POST) new spots.
+* Logged in hosts can update (EDIT and DELETE) only the spots they manage.
 
-## 4. Notes
-* Logged in users can POST their notes to properties.
-* Logged in users can EDIT and DELETE their own notes.
-* Logged in users can GET all their notes by each property.
+## 4. Bookings
+* Logged in users can create (POST) new bookings.
+* Logged in users can search (GET) all bookings belong to them.
+* Logged in users can update (EDIT and DELETE) future bookings only.
 
-## 5. Production README
+## 5. Spots Search (by location & availability) & Google Maps on Search
+* Logged in users can search (GET) all spots by location, availability and Google Maps
+
+## 6. Reviews
+* Logged in users can create (POST) new reviews for properties they've stayed at.
+* Logged in hosts can create (POST) responses to users.
+* Logged in users can update (EDIT and DELETE) their own reviews.
+
+## 7. User/Host Profiles
+* Logged in users/hosts can create (POST) a profile.
+* Logged in users/hosts can update (EDIT and DELETE) their profiles.
+
+## 8. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -28,12 +40,7 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 6. Future Features
+## 9. Future Features
 The following functionality is under development
-* Rich-Text Editing
-* Google Maps API
-* Tasks
-* Lists
 * Calendar
-* Search
-* Tags
+* Messaging
