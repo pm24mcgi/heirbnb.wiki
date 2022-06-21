@@ -6,7 +6,7 @@
 * wifi
 * washer/dryer
 * kitchen
-* air conidtioning
+* air conditioning
 * tv
 * iron
 * hair dryer
