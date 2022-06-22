@@ -22,8 +22,8 @@
 * Logged in users can search (GET) all spots by location, availability and Google Maps
 
 ## 6. Reviews
+* Logged in users can see (GET) all reviews for any property.
 * Logged in users can create (POST) new reviews for properties they've stayed at.
-* Logged in hosts can create (POST) responses to users.
 * Logged in users can update (EDIT and DELETE) their own reviews.
 
 ## 7. User/Host Profiles
