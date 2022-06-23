@@ -32,10 +32,10 @@ As a registered and unauthorized user, I want to be able to log-in to the websit
 
 ## Log Out
 ### Acceptance Criteria
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-        ** While on any page of the site:
-             ** I can log out of my account and be redirected to the home page.
-               ** So that I can easily log out to keep my information secure.
+As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+#### While on any page of the site:
+* I can log out of my account and be redirected to the home page.
+* So that I can easily log out to keep my information secure.
 
 ## Profile Page
 As a logged in user, I would like to see my bookings along with their reviews.
