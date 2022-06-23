@@ -12,7 +12,7 @@ As an unregistered user, I want to be able to CREATE an account to sign in in or
 * User is automatically logged in so I can access the site’s functionality.
 
 ## Demo User
-*As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
 
 * * When I'm on either the `/signup` or `/login` pages:
 
