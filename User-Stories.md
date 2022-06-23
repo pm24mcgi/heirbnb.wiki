@@ -5,8 +5,7 @@
 ## Sign Up
 
 As an unregistered user, I want to be able to CREATE an account to sign in in order to interact with the web application.
-
-** Acceptance Criteria**
+### Acceptance Criteria
 * When I’m on the `/signup` page:
 * Signup form includes space for email, username, and password.
 * If invalid data is entered the user gets an error message.
@@ -23,7 +22,7 @@ As an unregistered user, I want to be able to CREATE an account to sign in in or
 
 ## Log in
 As a registered and unauthorized user, I want to be able to log-in to the website via a log-in form.
-**Acceptance Criteria
+### Acceptance Criteria
  * When I'm on the /login page:
  ** I would like to be able to enter my email and password on a clearly laid out form.
  ** I would like the website to log me in upon successful completion of the log-in form.
@@ -33,7 +32,7 @@ As a registered and unauthorized user, I want to be able to log-in to the websit
  **** So that I can try again without needing to refill forms I entered valid data into.
 
 ## Log Out
-**Acceptance Criteria**
+### Acceptance Criteria
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
         ** While on any page of the site:
              ** I can log out of my account and be redirected to the home page.
@@ -41,13 +40,13 @@ As a registered and unauthorized user, I want to be able to log-in to the websit
 
 ## Profile Page
 As a logged in user, I would like to see my bookings along with their reviews.
-**Acceptance Criteria**
+### Acceptance Criteria
 * A user can create a profile page showing their bookings and reviews
 * A user can edit or delete their profile page
 
 ## Spots 
 I would like to be able to see spots that are available for rent in particular areas.
-**Acceptance Criteria**
+### Acceptance Criteria
 * There is a page with spots listed in full.
 * There is a search bar in the navigation bar that allows the user to search spots in certain areas.
 * Spots will show details such as price per night and review rating.
@@ -55,14 +54,14 @@ I would like to be able to see spots that are available for rent in particular a
 
 ## Bookings
 As a logged in user, I would like to be able to create bookings where I may make my property/properties available for rent.
-**Acceptance Criteria**
+### Acceptance Criteria
 * There is a page that lists all current bookings that belong to the user.
 * User can add a new booking and list all amenities as well as a price per night.
 * User can edit an existing booking or remove the booking in its entirety.
 
 ## Reviews
 I would like to be able to see all reviews that have been posted about a particular spot/booking.
-**Acceptance Criteria**
+### Acceptance Criteria
 * Each booking/spot can have a review written about it by any user who has stayed at the property.
 * User can add a new review to a property they have visited.
 * User can edit or delete any review they have written.
@@ -70,5 +69,5 @@ I would like to be able to see all reviews that have been posted about a particu
 
 ## Ratings
 I would like to be able to see what the average rating for a booking/spot is.
-**Acceptance Criteria**
+### Acceptance Criteria
 * Users can leave a rating on a property they've visited when writing a review.
