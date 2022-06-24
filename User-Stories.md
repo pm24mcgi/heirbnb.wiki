@@ -55,7 +55,7 @@ I would like to be able to see spots that are available for rent in particular a
 As a logged in user, I would like to be able to create bookings where I may make my property/properties available for rent.
 ### Acceptance Criteria
 * There is a page that lists all current bookings that belong to the user.
-* User can add a new booking and list all amenities as well as a price per night.
+* User can add a new booking for a spot they would like to stay at.
 * User can edit an existing booking or remove the booking in its entirety.
 
 ## Reviews
