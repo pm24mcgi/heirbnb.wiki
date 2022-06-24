@@ -27,6 +27,7 @@
 * Logged in users can update (EDIT and DELETE) their own reviews.
 
 ## 7. User/Host Profiles
+* Logged in users can see (GET) all profiles.
 * Logged in users/hosts can create (POST) a profile.
 * Logged in users/hosts can update (EDIT and DELETE) their profiles.
 
