@@ -1,9 +1,5 @@
-<h1 align="center">Welcome to NAME!</h1>
-<h1 align="center">emojis</h1>
+<h1 align="center">Welcome to HeirBnB!</h1>
 
 <p align="center">Description</p>
 
-<p align="center"><a  href="https://r-e-mind.herokuapp.com/">NAME Live Demo</a></p>
-
-# Screenshots
-
+<p align="center"><a  href="https://heir-bnb-app.herokuapp.com/">Live Demo</a></p>
